@@ -1,0 +1,14 @@
+request_id,client_name,industry,service,urgency,budget,required_skills,estimated_hours,preferred_level,start_date
+REQ-001,Northstar Foods,Consumer,Supply Chain Process Improvement,Priority,18000,process mapping|supply chain|excel,24,Consultant,2026-06-22
+REQ-002,Apex Credit Union,Financial Services,Executive KPI Dashboard,Standard,15000,data visualization|power bi|financial analysis,20,Consultant,2026-06-29
+REQ-003,Harbor Health,Healthcare,Patient Intake Automation,Urgent,22000,process mapping|automation|healthcare,28,Manager,2026-06-18
+REQ-004,Solstice Retail,Retail,Market Entry Strategy,Standard,26000,market research|strategy|financial modeling,32,Manager,2026-07-06
+REQ-005,BluePeak Energy,Energy,Procurement Cost Reduction,Priority,20000,procurement|data analysis|negotiation,24,Consultant,2026-06-25
+REQ-006,Arcadia Labs,Technology,Product Pricing Strategy,Urgent,12000,pricing|strategy|financial modeling,16,Manager,2026-06-17
+REQ-007,MetroWorks,Public Sector,Operations Performance Dashboard,Standard,17500,data visualization|power bi|operations,24,Consultant,2026-07-01
+REQ-008,Oak & Main,Consumer,Customer Analytics,Priority,14000,sql|data analysis|segmentation,20,Analyst,2026-06-24
+REQ-009,Evergreen Partners,Professional Services,CRM Workflow Automation,Standard,16000,automation|process mapping|crm,20,Consultant,2026-06-30
+REQ-010,Redwood Manufacturing,Manufacturing,Plant Capacity Optimization,Priority,23000,operations|capacity planning|excel,30,Manager,2026-06-23
+REQ-011,Clearwater Transit,Transportation,Route Profitability Analysis,Standard,13000,,18,Consultant,2026-07-02
+REQ-012,Juniper Bank,Financial Services,Risk Reporting Automation,Urgent,11000,automation|risk|python,22,Manager,2026-06-18
+

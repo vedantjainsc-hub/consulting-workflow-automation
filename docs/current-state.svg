@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="420" viewBox="0 0 1400 420">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#607482"/>
+    </marker>
+    <style>
+      .title{font:700 30px Arial;fill:#132A3A}.label{font:600 17px Arial;fill:#132A3A}
+      .small{font:14px Arial;fill:#526675}.box{fill:#fff;stroke:#B7C8D1;stroke-width:2}
+      .pain{fill:#FFF0EC;stroke:#E86A4F;stroke-width:2}.line{stroke:#607482;stroke-width:3;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1400" height="420" fill="#F4F7F9"/>
+  <text x="55" y="55" class="title">Current state: manual handoffs create delay and inconsistent decisions</text>
+  <g transform="translate(55 120)">
+    <rect class="box" rx="14" width="180" height="100"/>
+    <text class="label" x="90" y="42" text-anchor="middle">Client emails</text>
+    <text class="label" x="90" y="66" text-anchor="middle">free-text request</text>
+    <line class="line" x1="180" y1="50" x2="225" y2="50"/>
+    <rect class="pain" x="230" rx="14" width="180" height="100"/>
+    <text class="label" x="320" y="42" text-anchor="middle">Coordinator checks</text>
+    <text class="label" x="320" y="66" text-anchor="middle">completeness</text>
+    <line class="line" x1="410" y1="50" x2="455" y2="50"/>
+    <rect class="box" x="460" rx="14" width="180" height="100"/>
+    <text class="label" x="550" y="42" text-anchor="middle">Search staffing</text>
+    <text class="label" x="550" y="66" text-anchor="middle">spreadsheet</text>
+    <line class="line" x1="640" y1="50" x2="685" y2="50"/>
+    <rect class="pain" x="690" rx="14" width="180" height="100"/>
+    <text class="label" x="780" y="42" text-anchor="middle">Message practice</text>
+    <text class="label" x="780" y="66" text-anchor="middle">leads</text>
+    <line class="line" x1="870" y1="50" x2="915" y2="50"/>
+    <rect class="box" x="920" rx="14" width="180" height="100"/>
+    <text class="label" x="1010" y="42" text-anchor="middle">Compare candidates</text>
+    <text class="label" x="1010" y="66" text-anchor="middle">manually</text>
+    <line class="line" x1="1100" y1="50" x2="1145" y2="50"/>
+    <rect class="box" x="1150" rx="14" width="180" height="100"/>
+    <text class="label" x="1240" y="42" text-anchor="middle">Staffing lead</text>
+    <text class="label" x="1240" y="66" text-anchor="middle">approves</text>
+  </g>
+  <g transform="translate(270 275)">
+    <rect class="pain" rx="12" width="260" height="70"/>
+    <text class="label" x="130" y="30" text-anchor="middle">Clarification loops</text>
+    <text class="small" x="130" y="52" text-anchor="middle">Incomplete inputs restart the process</text>
+    <rect class="pain" x="300" rx="12" width="260" height="70"/>
+    <text class="label" x="430" y="30" text-anchor="middle">Fragmented visibility</text>
+    <text class="small" x="430" y="52" text-anchor="middle">Capacity lives across messages and files</text>
+    <rect class="pain" x="600" rx="12" width="260" height="70"/>
+    <text class="label" x="730" y="30" text-anchor="middle">Subjective comparison</text>
+    <text class="small" x="730" y="52" text-anchor="middle">Decisions are difficult to reproduce</text>
+  </g>
+</svg>
+

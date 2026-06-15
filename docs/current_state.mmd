@@ -1,0 +1,12 @@
+flowchart LR
+    A[Client emails request] --> B[Coordinator reads free text]
+    B --> C{Information complete?}
+    C -- No --> D[Email client for clarification]
+    D --> B
+    C -- Yes --> E[Search staffing spreadsheet]
+    E --> F[Message practice leads]
+    F --> G[Compare skills, rates, and availability]
+    G --> H[Prepare recommendation]
+    H --> I[Staffing lead approves]
+    I --> J[Notify client and consultant]
+

@@ -1,0 +1,15 @@
+flowchart LR
+    A[Structured client request] --> B[Automated validation]
+    B --> C{Complete?}
+    C -- No --> D[Return targeted corrections]
+    C -- Yes --> E[Categorize practice and urgency]
+    E --> F[Score eligible consultants]
+    F --> G{Exception?}
+    G -- Yes --> H[Escalation queue]
+    G -- No --> I[Ranked recommendation]
+    H --> J[Staffing lead reviews]
+    I --> J
+    J --> K{Human approval}
+    K -- Approve --> L[Notify stakeholders]
+    K -- Revise --> F
+

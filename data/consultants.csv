@@ -1,0 +1,12 @@
+consultant_id,name,level,skills,weekly_capacity_hours,current_allocation_hours,hourly_rate
+CON-001,Maya Chen,Manager,process mapping|supply chain|excel|operations|capacity planning,40,12,190
+CON-002,Noah Williams,Consultant,data visualization|power bi|financial analysis|operations,40,14,145
+CON-003,Priya Shah,Manager,process mapping|automation|healthcare|crm,40,8,200
+CON-004,Liam Garcia,Manager,market research|strategy|financial modeling|pricing,40,10,195
+CON-005,Sofia Martinez,Consultant,procurement|data analysis|negotiation|excel,40,18,150
+CON-006,Ethan Brown,Analyst,sql|data analysis|segmentation|python,40,16,105
+CON-007,Olivia Davis,Consultant,automation|process mapping|crm|python,40,22,155
+CON-008,Arjun Patel,Manager,operations|capacity planning|excel|supply chain,40,38,185
+CON-009,Grace Kim,Manager,automation|risk|python|financial analysis,40,24,205
+CON-010,Lucas Wilson,Consultant,data visualization|power bi|operations|sql,40,14,145
+
